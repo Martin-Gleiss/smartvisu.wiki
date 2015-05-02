@@ -1,4 +1,4 @@
-# What is new in release v2.7 #
+# What is new in release v2.7? #
 Smarthome.py Monitor is now inclueded
   * new: SmartHome.py Montior page
   * new: SmartHome.py Monitor
