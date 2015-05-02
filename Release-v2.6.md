@@ -1,4 +1,4 @@
-# What is new in release v2.6 #
+# What is new in release v2.6? #
 
 News & improvements:
   * New: dynamic icons -- svg-icons for continuous values
