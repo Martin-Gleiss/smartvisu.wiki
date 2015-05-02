@@ -39,7 +39,7 @@ displays a list of logging-information<br>
 <img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.7/mo_log.png' title='widget: status.log' width='700'>
 
 
-<h2>plot.period (zommable)</h2>
+<h2>plot.period (zoomable)</h2>
 
 plot.period is now zoomable<br>
 <br>
