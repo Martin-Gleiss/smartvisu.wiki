@@ -30,30 +30,29 @@ Beside that we have made many improvements:
 
 displays a some logging-information
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.7/mo_shpy.png' title='SmartHome.py Monitor' width='700'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.7/mo_shpy.png' title='SmartHome.py Monitor' width='700'>
 
 
 <h2>status.log</h2>
 displays a list of logging-information<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.7/mo_log.png' title='widget: status.log' width='700'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.7/mo_log.png' title='widget: status.log' width='700'>
 
 
 <h2>plot.period (zommable)</h2>
 
 plot.period is now zoomable<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.7/wt_plotperiodzoom1.png' title='widget: plot.period' width='400'> ---><br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.7/wt_plotperiodzoom2.png' title='widget: plot.period' width='400'>
-
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.7/wt_plotperiodzoom1.png' title='widget: plot.period' width='400'> ---><br>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.7/wt_plotperiodzoom2.png' title='widget: plot.period' width='400'>
 
 <h2>basic.formula</h2>
 
 calculate values and display<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.7/wt_basic.formular.png' title='widget: basic.formula' width='700'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.7/wt_basic.formular.png' title='widget: basic.formula' width='700'>
 
 
 <h2>more svg-icons</h2>
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.7/di_svg.png' title='svg' width='700'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.7/di_svg.png' title='svg' width='700'>
