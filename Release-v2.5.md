@@ -1,4 +1,4 @@
-# What is new in release v2.5 #
+# What is new in release v2.5? #
 
 Some new widgets inclueded in this shipping:
   * multimedia.station for tv- and radio-stations
