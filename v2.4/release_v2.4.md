@@ -19,22 +19,22 @@ Beside that we have made many improvements:
 
 A plot with one or more series.
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.4/wt_plot_period_std.jpg' title='widget: plot.period' width='300'>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.4/wt_plot_period_individual.jpg' title='widget: plot.period' width='300'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.4/wt_plot_period_std.jpg' title='widget: plot.period' width='300'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.4/wt_plot_period_individual.jpg' title='widget: plot.period' width='300'>
 
 
 <h2>plot.rtr</h2>
 
 A plot designed for use with a rtr. One serie for set-value, one for actual-value and a pie chart for the time the actor is on.<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.4/wt_plot_rtr.jpg' title='widget: plot.rtr' width='300'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.4/wt_plot_rtr.jpg' title='widget: plot.rtr' width='300'>
 
 
 <h2>plot.comfortchart</h2>
 
 This plot shows when we feel comfortable.<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.4/wt_comfortchart.jpg' title='widget: plot.comfortchart' width='300'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.4/wt_comfortchart.jpg' title='widget: plot.comfortchart' width='300'>
 
 
 More plots will come in future!<br>
@@ -46,13 +46,13 @@ More plots will come in future!<br>
 
 A new way to choose a color. Written by Marcus Popp.<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.4/wt_colordisc.jpg' title='widget: basic.colordisc' width='300'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.4/wt_colordisc.jpg' title='widget: basic.colordisc' width='300'>
 
 
 <h2>design: cube v2</h2>
 
 Design "Cube" has become a facelift.<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.4/tb_cube_v2.jpg' title='design: cube v2' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.4/tb_cube_v2.jpg' title='design: cube v2' width='600'>
 
 

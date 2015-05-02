@@ -15,6 +15,6 @@ News & improvements:
 
 Dynamic icons are based on svg-images. They are directly rendered in the browser and are the fastest way to show dynamic changes.
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.6/di_svg1.png' title='dynamic icon - value 1' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.6/di_svg1.png' title='dynamic icon - value 1' width='600'>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.6/di_svg2.png' title='dynamic icon - value 2' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.6/di_svg2.png' title='dynamic icon - value 2' width='600'>

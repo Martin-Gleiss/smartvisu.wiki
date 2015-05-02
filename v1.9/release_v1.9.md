@@ -20,7 +20,7 @@ for example:
 ## calendar.list ##
 for all events in a Google-Calendar. You may place this widget on your startscreen.
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v1.9/tb_startscreen_calendar.jpg' title='widget: calendar.list on startscreen' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v1.9/tb_startscreen_calendar.jpg' title='widget: calendar.list on startscreen' width='600'>
 
 <h1>Details</h1>
 The calendar widgets must be configured through the config-page.<br>
@@ -31,11 +31,11 @@ The calendar widgets must be configured through the config-page.<br>
 <br>
 <b>3.</b> Click 'xml' on the private link:<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v1.9/google_calendar_private.jpg' title='click xml' border='2' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v1.9/google_calendar_private.jpg' title='click xml' border='2' width='600'>
 
 <b>4.</b> Copy the link into the smartVISU config dialog: URL<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v1.9/tb_config_calendar.jpg' title='copy to URL' width='300'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v1.9/tb_config_calendar.jpg' title='copy to URL' width='300'>
 
 <b>5.</b> Make sure to use http: not https: (you can only use https: if php is compiled with ssl support).<br>
 <br>

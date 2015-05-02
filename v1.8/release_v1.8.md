@@ -7,12 +7,12 @@ Two new widgets (located in 'widgets/phone.html') come to show the caller-lists.
 ## phone.missedlist ##
 for calls witch are not ansered. You may place this list on your startscreen.
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v1.8/tb_startscreen.jpg' title='widget: phone.missedlist on startscreen' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v1.8/tb_startscreen.jpg' title='widget: phone.missedlist on startscreen' width='600'>
 
 <h2>phone.list</h2>
 for all incoming and outgoing calls<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v1.8/wt_phone.list.jpg' title='widget: phone.list' width='400'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v1.8/wt_phone.list.jpg' title='widget: phone.list' width='400'>
 
 
 <h1>Details</h1>

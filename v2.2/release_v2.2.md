@@ -26,18 +26,18 @@ The standard-port is 2424.
 
 ## Model-home: Otterstaetter ##
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.2/tb_otterstaetter.jpg' title='model-home: Otterstaetter' width='800'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.2/tb_otterstaetter.jpg' title='model-home: Otterstaetter' width='800'>
 
 
 <h2>Model-home: Meister</h2>
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.2/tb_meister.jpg' title='model-home: Meister' width='800'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.2/tb_meister.jpg' title='model-home: Meister' width='800'>
 
 
 <h2>Event and Notification Center</h2>
 
 A notification might be: an info, an 'ok' or an 'error'. All drivers or services display there messages with the notification-center.<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.2/mo_event_error.jpg' title='notify: an error' width='300'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.2/mo_event_error.jpg' title='notify: an error' width='300'>
 
 

@@ -7,7 +7,7 @@ In this release, realtime is implemented in the 'offline'-driver and 'linknx'-dr
 
 In future releases other drivers will be implemented with the use of websockets.
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.0/cf_knx.jpg' title='config: switch realtime on!' width='300'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.0/cf_knx.jpg' title='config: switch realtime on!' width='300'>
 
 
 <h2>device.shutter</h2>
@@ -18,13 +18,13 @@ You may easily bind two (or more) widgets together, if you are going to use the 
 <br>
 The left widget is 'device.blind' and the right one 'device.shutter':<br>
 <br>
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.0/wt_shutter_1.jpg' title='widget: device.shutter' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.0/wt_shutter_1.jpg' title='widget: device.shutter' width='600'>
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.0/wt_shutter_2.jpg' title='widget: device.shutter, no blades' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.0/wt_shutter_2.jpg' title='widget: device.shutter, no blades' width='600'>
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.0/wt_shutter_3.jpg' title='widget: device.shutter, fully opened blades' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.0/wt_shutter_3.jpg' title='widget: device.shutter, fully opened blades' width='600'>
 
-<img src='http://smartvisu.googlecode.com/svn/wiki/v2.0/wt_shutter_4.jpg' title='widget: device.shutter, partly opened blades' width='600'>
+<img src='https://raw.githubusercontent.com/wiki/martin-gleiss/smartvisu/v2.0/wt_shutter_4.jpg' title='widget: device.shutter, partly opened blades' width='600'>
 
 Implement it like this:<br>
 <pre><code>{{ device.blind('blind1', 'Blind', 'bath_blind_mov', 'bath_blind_stop', 'bath_blind_pos', 'bath_blind_adjust', 'bath_blind_angle') }}<br>
