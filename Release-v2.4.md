@@ -1,4 +1,4 @@
-# What is new in release v2.4 #
+# What is new in release v2.4? #
 
 A new functionality added in this release: PLOTS!. There a a couple of standard
 plots build in: plot.period, plot.rtr, plot.comfortchart. Plots work only with backend
