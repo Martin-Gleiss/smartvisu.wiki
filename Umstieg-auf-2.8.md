@@ -23,3 +23,20 @@ neu: <img class="icon icon1" src="{{ icon }}light_light.svg" style="fill: #ff000
 
 ## Google-Kalender
 Am einfachsten kann der neue iCal-Service verwendet werden. Als URL wird die Privatadresse angegeben, welche in den Einstellungen des Kalenders bei Google zu finden ist.
+
+
+## Bei Nutzung im Zusammenspiel mit SmartHomeNG
+Wenn smartVISU im Zusammenspiel mit SmartHomeNG genutzt wird, sind folgende Punkte zu beachten:
+
+### SQLite Plugin
+Anstelle des Plugins **`sqlite`** ist das Plugin **`sqlite_visu_28`** in SmartHomeNG zu konfigurieren. Dieses Plugin konvertiert beim ersten Start die sqlite Datenbank von SmartHomeNG. Um den Weg zurück zu ermöglichen, sollte vorher (bei gestopptem SmartHomeNG) eine Sicherung der Datenbank angelegt werden. Dazu eine Kopie der Datei **`var/db/smarthome.db`** erzeugen.
+
+### Autogenerierung von Visu Pages
+...
+
+
+## Bei Nutzung im Zusammenspiel mit smarthome.py
+Wenn smartVISU im Zusammenspiel mit SmartHome.py genutzt wird, sind folgende Punkte zu beachten:
+
+### SQLite Plugin
+...
