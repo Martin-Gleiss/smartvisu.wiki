@@ -25,7 +25,7 @@ neu: <img class="icon icon1" src="{{ icon }}light_light.svg" style="fill: #ff000
 Am einfachsten kann der neue iCal-Service verwendet werden. Als URL wird die Privatadresse angegeben, welche in den Einstellungen des Kalenders bei Google zu finden ist.
 
 
-# Bei Nutzung im Zusammenspiel mit SmartHomeNG
+# Bei Nutzung mit SmartHomeNG
 Wenn smartVISU im Zusammenspiel mit SmartHomeNG genutzt wird, sind folgende Punkte zu beachten:
 
 ### SQLite Plugin
@@ -35,7 +35,7 @@ Anstelle des Plugins **`sqlite`** ist das Plugin **`sqlite_visu_28`** in SmartHo
 Es muss darauf geachtet werden, dass die Standard Icons der smartVISU nur noch im svg Format vorliegen (siehe oben). Daher müssen in den **`sv_widget`** Attributen der Items für diese Icons die oben beschriebenen Änderungen vorgenommen werden.
 
 
-# Bei Nutzung im Zusammenspiel mit smarthome.py
+# Bei Nutzung mit smarthome.py
 Wenn smartVISU im Zusammenspiel mit SmartHome.py genutzt wird, sind folgende Punkte zu beachten:
 
 ### SQLite Plugin
