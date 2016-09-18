@@ -34,6 +34,7 @@ Anstelle des Plugins **`sqlite`** ist das Plugin **`sqlite_visu_28`** in SmartHo
 ### Autogenerierung von Visu Pages
 Es muss darauf geachtet werden, dass die Standard Icons der smartVISU nur noch im svg Format vorliegen (siehe oben). Daher müssen in den **`sv_widget`** Attributen der Items für diese Icons die oben beschriebenen Änderungen vorgenommen werden.
 
+Falls noch das **`visu`** Plugin im Einsatz ist, wird die Umstellung auf die beiden Plugins **`visu_websocket`** und **`visu_smartvisu`** empfohlen. Weitergehende Informationen sind [hier](https://github.com/smarthomeNG/smarthome/wiki/Visu_Unterstützung_in_v1.2) zu finden.
 
 # Bei Nutzung mit smarthome.py
 Wenn smartVISU im Zusammenspiel mit SmartHome.py genutzt wird, sind folgende Punkte zu beachten:
