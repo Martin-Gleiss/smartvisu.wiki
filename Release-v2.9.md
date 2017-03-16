@@ -8,7 +8,7 @@ The most probable cause for unpredictable problems is the update of jQuery Mobil
 
 In following additional cases you have to make slight adjustments of your widget's call:
 - If you use `basic.formula` to inject html code you have to pass 'html' as unit as html code will be encoded now. On this occassion you may also switch to `basic.print` as `basic.formula` is deprecated.
-- Users of 3rd party `uzsu_icon` have to change to newly integrated `device.uzsuicon` as the popup in 3rd party version does not work with jQUery Mobile 1.4. Please mind the stripped of underline in widget name and the removed parameter designType (this depends now automatically on selected I/O-driver).
+- Users of 3rd party `uzsu_icon` have to change to newly integrated `device.uzsuicon` as the popup in 3rd party version does not work with jQuery Mobile 1.4. Please mind the stripped of underline in widget name and the removed parameter designType (this depends now automatically on selected I/O-driver).
 
 If you used any non-integrated widgets or services (as e.g. hiddenswitch widget or nextcloud calendar) please have a look at the changes below. There are lots of new widgets, features and possibilities. Some widgets are very powerfull and versatile now (namely basic.stateswitch and basic.symbol) thereby many use cases can be covered by them.
 
