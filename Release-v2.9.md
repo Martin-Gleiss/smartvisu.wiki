@@ -18,7 +18,7 @@ Users of calendar service `GoogleV3` (now called `Google API`) have to do some c
 2. On [Google Developer Console](https://console.developers.google.com/) new credentials of type **Webserver** have to be created. This is done by:
     1. Choose **Credentials** in menu on the left side.
     2. Click on **Create credentials** on top and select **Help me choose**.
-    1. Open smartVISU configuration page in an other window and click on **Authorize** under **Calendar** -> **Other Data Sources** (only visible if `Google API`is selected).
+    1. Open smartVISU configuration page in an other window and click on **Authorize** under  **Other Data Sources** -> **Calendar** (only visible if `Google API`is selected).
     4. Follow instructions in dialog starting at **step 6**.
 3. In 2.8 calendars could get selected by entering the calendar ID in URL field. This is simplified to enter calendar display names comma-separated in field *Calendar*.  
 ***Warning***: If you don't enter any name, all your calendars are shown (before only your primary one was shown).
