@@ -13,7 +13,7 @@ In following additional cases you have to make slight adjustments of your widget
 - Users of 3rd party `uzsu_icon` have to change to newly integrated `device.uzsuicon` as the popup in 3rd party version does not work with jQuery Mobile 1.4. Please mind the stripped of underline in widget name and the removed parameter designType (this depends now automatically on selected I/O-driver).
 
 ### GoogleV3 calendar service
-Users of calendar service `GoogleV3` (now called `Google API`) have to do some configuration changes, as the authorization has not to be done manually but is integrated on configuration page:
+Users of calendar service `GoogleV3` (now called `Google API`) have to do some configuration changes, as the authorization has no longer to be done manually but is integrated on configuration page now.
 1. If you update by calling `git pull` execute a `git checkout lib/calendar/service/googleV3.php` first to discard your manual changes of client ID etc. in code file.
 2. On [Google Developer Console](https://console.developers.google.com/) new credentials of type **Webserver** have to be created. This is done by:
     1. Choose **Credentials** in menu on the left side.
