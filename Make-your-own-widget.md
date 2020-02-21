@@ -1,4 +1,4 @@
-Widgets provide access to the variable items using java script code. They consist of html macros which can be augmentented by java scripts. You should place your own widgets in the dropins/widgets folder.
+Widgets provide access to the variable items using java script code. They consist of Twig/html macros which can be augmentented by java script. You should place your own widgets in the dropins/widgets folder.
 
 ## Simple Twig macros 
 These widgets assemble standard widgets into combined visualisation elements. Here is a simple dimmer widget as example:
