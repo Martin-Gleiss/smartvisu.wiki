@@ -1,4 +1,4 @@
-Widgets provide access to the variable items using java script code. They consist of Twig/html macros which can be augmentented by java script. You should place your own widgets in the dropins/widgets folder.
+Widgets provide access to the variable items using java script code. They consist of Twig/html macros which can be augmentented by java script. You should place your own widgets in the pages/<yourpages>/widgets folder. Don't use the dropins/widgets folder if you are using the auto page generation function in smarthomeNG (plugin visu_smartvisu) since this plugin empties the folder first before putting smarthomeNG plugins widgets there.
 
 ## Simple Twig macros 
 These widgets assemble standard widgets into combined visualisation elements. Here is a simple dimmer widget as example:
