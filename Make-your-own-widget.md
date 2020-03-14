@@ -3,7 +3,7 @@ Widgets provide access to the variable items using java script code. They consis
 ## Simple Twig macros 
 These widgets assemble standard widgets into combined visualisation elements. Here is a simple dimmer widget as example:
 
-**The head describes the macro parameters for documentation purposes** 
+**The head ("docstring") describes the macro parameters for documentation purposes** 
 ```
 /**  
 * Standard dimmer with switching and dimming function  
@@ -24,7 +24,39 @@ These widgets assemble standard widgets into combined visualisation elements. He
 * @param {value=} the maximum value to display if the slider is moved to total right if this should differ from sent/received value (optional, default like max)  
 */
 ```
-Additional information can be found here: https://github.com/Martin-Gleiss/smartvisu/blob/develop/dropins/README.md#widgets
+#### Docstring ####
+Every widget macro must be documented by a preceding docstring comment which is used to generate documentation and contains information for Template Checker.
+This has to be right above the macro defintion and starts by `/**` and end with `*/`. Every line has to begin with a `*`.
+
+The first line has to contain a short description of the widget.
+
+On the following lines the parameters are described in the same order as they are defined in the macro (the order is essential!).
+These lines start with the keyword `@param` followed by an expression in `{}` which contains the type, form, options and allowed values. This is followed by a description of the parameter. The description may have line breaks, but please note that subsequent lines may not start with a star `*`.
+
+The type may be one of the following:
+- id: Unique id
+- image: An icon of the icons folder
+- text: A string
+- value: A number
+- color: Any css color like #FF0000, rgb(255,0,0), hsl(0, 100%, 50%), red or icon1
+- item: A backend item
+- iconseries: A dynamic icon or a series icon (i.e. one with multiple states ending on _00, _10 etc.)
+- type: A type of a button, one of 'micro', 'mini', 'midi', 'icon' or 'text'
+- duration: A duration like 1h or 30s
+- format: PHP sprint like expression
+- formula: A JavaScript expression
+- url: Any valid URL (absolute or relative)
+
+Parameters which have to be a list are marked by suceeding square brackets: `@param {value[]}`
+If the list-form is optional (i.e. a single value or a list is accepted) add a question mark in the brackets: `@param {value[?]}`
+
+A parameter may be marked as optional by adding an equal sign after the type: `@param {text=}`
+If the parameter has a default value, add it after the equal sign: `@param {text=hello}`. Remember: This is just for documentation purposes, the default value itself has to be set in your code.
+Use the array form to set a list as default value: `@param {value[]=[0,1]}`
+
+Some types can be limitted to discrete values by adding a list of allowed values in parentheses: `@param {text(left,right)}`
+If this is used for *formula* or *type* the values are allowed in addition to the predefined ones; i.e. `@param {type(foo)}` allows 'micro', 'mini', 'midi', 'icon', 'text' or 'foo'
+
 
 **Macro definition with parameters**  
 The macro name and parameter field is being defined here. Later, the widget will be called with filename.macro if filename.html is imported as "filename" in your html page. E.g. if the macro is stored in "device.html" the call is "{{ device.dimmer (..<params>..) }} "  
@@ -72,5 +104,5 @@ The HTML tag must have an attribute called "data-widget" which corresponds to th
 ```
 The java code is used to dynamically change the page contents according to the item values. The composition of the different methods can't be described here in detail. 
 
-Additional information can be found here: https://github.com/Martin-Gleiss/smartvisu/blob/develop/dropins/README.md#widgets
+
 
