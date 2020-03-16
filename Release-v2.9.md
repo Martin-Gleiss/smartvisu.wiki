@@ -62,7 +62,7 @@ Please check [changelog.md](https://github.com/Martin-Gleiss/smartvisu/blob/deve
 - multimedia.slideshow: Fix items, add control buttons and reverse parameter
 - clock.miniclock: New parameter 'format'
 - status.notify: New items for title, signal, level and acknowledgement
-- multimedia.image: add items to define source and trigger for refresh 
+- multimedia.image: add items to define imgage source and trigger for refresh 
 
 ### Other New Features
 - Inline documentation can be called directly in system menu now (i.e. w/o changing pages in configuration)
