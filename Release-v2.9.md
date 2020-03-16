@@ -1,7 +1,5 @@
 # Migration to v2.9
 
-_**This article is still under development. So the list of required changes is not completed.**_
-
 First of all: It is likely that you don't have to change anything immediately, as compatibility was a concern while developing v2.9. But be aware of widgets and services marked 'deprecated' as they may be removed in later versions.  
 
 ### jQuery Mobile update
@@ -33,37 +31,32 @@ Please check [changelog.md](https://github.com/Martin-Gleiss/smartvisu/blob/deve
 
 ### New / Changed Widgets
 - ID is now optional in most widgets
-- New: basic.stateswitch (improves and supersedes basic.button, basic.dual, basic.multistate and basic.switch)
+- New: basic.stateswitch (improves and replaces basic.button, basic.dual, basic.multistate and basic.switch)
 - New: basic.icon (shows an icon, optionally colored statically or dynamically by item)
 - New: basic.input (displays an input field for text, number or date/time/duration)
-- New: basic.print (improves and supersedes basic.float, basic.formula and basic.value)
+- New: basic.print (improves and replaces basic.float, basic.formula and basic.value)
 - New: basic.select (select a value by menu or array of buttons)
-- New: basic.color (supersedes basic.colordisc and basic.rgb) with new parameter 'colormodel' for HSV or HSL model and possibility to pass values as list in one item
+- New: basic.color (replaces basic.colordisc and basic.rgb) with new parameter 'colormodel' for HSV or HSL model and possibility to pass values as list in one item
 - New: status.badge (displays a notification badge)
 - New: basic.offset (button to increase or decrease a value)
 - New: device.roofwindow (to show and control a roof window)
-- New: device.uzsuicon (to control UZSU in smarthome.py and FHEM)
-- New: device.uzsugraph (to control UZSU in smarthome.py and FHEM)
+- New: device.uzsuicon and device.uzsugraph (to control UZSU in smarthomeNG and FHEM)
 - New: calendar.waste (compact view of waste collection dates)
 - New: multimedia.audio (plays a soundfile)
-- New: plot.gauge
-- New: plot.pie
-- New: icon.cistern
-- New: icon.garagedoor
-- New: icon.heating (displays a heating colored with dynamic gradient)
-- New: icon.roofwindow
-- basic.symbol: Can also be used to show text only and to render as link, mode extended to adaptable formula (including thresholds), and - most important - may have multiple states now (so eventually, no series of symbols is needed anymore to cover mutiple states)
-- plot.period: Among other things: merged functionality of plot.minmaxavg and plot.multiaxis into it, more options like logarithmic and boolean scale, units, an advanced zoom mode as in Highstock, individual count and mode per series and the possibility to set any additional chart options
+- New: plot.gauge and plot.pie
+- New: dynamic icons icon.cistern, .garagedoor, .roofwindow and icon.heating (displays a heating colored with dynamic gradient)
+- basic.symbol: Can also be used to show text only and to render as link, mode extended to adaptable formula (including thresholds), and - most important - may have multiple states now (so eventually, no series of symbols is needed anymore to cover multiple states)
+- plot.period: Among other things: merged functionality of plot.minmaxavg and plot.multiaxis, more options like logarithmic and boolean scale, units, an advanced zoom mode as in Highstock, individual count and mode per series and the possibility to set any additional chart options
 - plot.temprose: New parameters 'series_label' and 'unit'
 - plot.rtr: New parameters 'tmin', 'tmax' and 'state_max' (last one is used to set datatype of state item). Additionally the algorithm for guessing dataype has been improved.
-- basic.slider: New parameters 'value_display', 'min_display' and 'max_display'
+- basic.slider: New parameters 'value_display', 'min_display' and 'max_display' 
 - device.blind & device.shutter: item_move is now optional
 - basic.shutter & device.shutter: min/max are renamed to value_top/bottom and value_top may be less than value_bottom
 - device.shutter: Value and text for pos1 and pos2 can be set by parameter
 - basic.tank & icon.* (dynamic icons): min is now implemented and max may be less than min
 - device.dimmer: New parameters to specify pic, color, 'min_display', 'max_display' and position of the switch (left or right)
 - device.rtr: New parameters to specify separate offset item and additional content
-- Use of dynamic icons in other widgets possible (e.g. basic.multiswitch or basic.symbol)
+- Use of dynamic icons in other widgets possible (e.g. basic.stateswitch or basic.symbol)
 - calendar.list: New parameters to select and colorize calendars
 - basic.checkbox & basic.flip: Value_on and value_off can be set by parameters
 - multimedia.slideshow: Fix items, add control buttons and reverse parameter
