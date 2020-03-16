@@ -105,5 +105,5 @@ Please check [changelog.md](https://github.com/Martin-Gleiss/smartvisu/blob/deve
 ### Updated Libraries
 - jQuery Mobile to 1.4.5
 - jQuery to 2.1.4
-- Highcharts changed to Highstock (which includes Highcharts), updatet to 6.2.0 and migrated to styled mode
+- Highcharts changed to Highstock (which includes Highcharts), updated to 6.2.0 and migrated to styled mode
 
