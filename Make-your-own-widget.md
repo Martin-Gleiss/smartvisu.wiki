@@ -57,6 +57,9 @@ Use the array form to set a list as default value: `@param {value[]=[0,1]}`
 Some types can be limitted to discrete values by adding a list of allowed values in parentheses: `@param {text(left,right)}`
 If this is used for *formula* or *type* the values are allowed in addition to the predefined ones; i.e. `@param {type(foo)}` allows 'micro', 'mini', 'midi', 'icon', 'text' or 'foo'
 
+It is now possible to include inline documentation plus examples for widgets put into dropins/widgets. Name the widget files which must include the head shown above `<widgetgroup>.html` and `<widgetgroup>.js`
+
+Then, the widget docu page with examples needs to be called `widget_<widgetgroup>.<macroname>.html`
 
 **Macro definition with parameters**  
 The macro name and parameter field is being defined here. Later, the widget will be called with filename.macro if filename.html is imported as "filename" in your html page. E.g. if the macro is stored in "device.html" the call is "{{ device.dimmer (..<params>..) }} "  
