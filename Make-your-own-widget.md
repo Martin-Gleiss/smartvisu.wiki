@@ -114,7 +114,7 @@ The java code is used to dynamically change the page contents according to the i
 ## Widget documentation
 Any widget in the dropins/widget folder should not only cointain the <widgetgroupname>.html and <widgetgroupname>.js, but also a small example html for every widget in your widgetgroup.
 
-Put this part into your example file that should be called widget_<widgetgroup>.<widget>.html
+Put this part into your example file that should be called widget_&lt;widgetgroup&gt;.&lt;widget&gt;.html
 ```
 {% extends "custom/widget_custom.html" %}
 {% block example %}
