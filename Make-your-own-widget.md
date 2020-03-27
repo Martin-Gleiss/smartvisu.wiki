@@ -1,5 +1,9 @@
 Widgets provide access to the variable items using java script code. They consist of Twig/html macros which can be augmentented by java script. You should place your own widgets in the dropins/widgets or pages/(yourpages)/widgets folder. Don't use the dropins/widgets folder if you are using the auto page generation function in smarthomeNG (plugin visu_smartvisu) with enabled widget handling since this plugin empties the folder first before putting smarthomeNG plugins widgets there.
 
+## Widget names
+Be aware that pages and widgets cannot have the same name! So if there is a widget called "multimedia.xxx", you have to avoid a multimedia.html in your pages folder!
+
+
 ## Simple Twig macros 
 These widgets assemble standard widgets into combined visualisation elements. Here is a simple dimmer widget as example:
 
@@ -54,7 +58,7 @@ A parameter may be marked as optional by adding an equal sign after the type: `@
 If the parameter has a default value, add it after the equal sign: `@param {text=hello}`. Remember: This is just for documentation purposes, the default value itself has to be set in your code.
 Use the array form to set a list as default value: `@param {value[]=[0,1]}`
 
-Some types can be limitted to discrete values by adding a list of allowed values in parentheses: `@param {text(left,right)}`
+Some types can be limited to discrete values by adding a list of allowed values in parentheses: `@param {text(left,right)}`
 If this is used for *formula* or *type* the values are allowed in addition to the predefined ones; i.e. `@param {type(foo)}` allows 'micro', 'mini', 'midi', 'icon', 'text' or 'foo'
 
 It is now possible to include inline documentation plus examples for widgets put into dropins/widgets. Name the widget files which must include the head shown above `<widgetgroup>.html` and `<widgetgroup>.js`
@@ -107,5 +111,14 @@ The HTML tag must have an attribute called "data-widget" which corresponds to th
 ```
 The java code is used to dynamically change the page contents according to the item values. The composition of the different methods can't be described here in detail. 
 
+## Widget documentation
+Any widget in the dropins/widget folder should not only cointain the <widgetgroupname>.html and <widgetgroupname>.js, but also a small example html for every widget in your widgetgroup.
 
+Put this part into your example file that should be called widget_<widgetgroup>.<widget>.html
+```
+{% extends "custom/widget_custom.html" %}
+{% block example %}
+    your example content
+{% endblock %}
+```
 
