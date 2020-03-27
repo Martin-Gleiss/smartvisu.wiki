@@ -112,7 +112,7 @@ The HTML tag must have an attribute called "data-widget" which corresponds to th
 The java code is used to dynamically change the page contents according to the item values. The composition of the different methods can't be described here in detail. 
 
 ## Widget documentation
-Any widget in the dropins/widget folder should not only cointain the <widgetgroupname>.html and <widgetgroupname>.js, but also a small example html for every widget in your widgetgroup.
+Any widget in the dropins/widget folder should not only cointain the &lt;widgetgroupname&gt;.html and &lt;widgetgroupname&gt;.js, but also a small example html for every widget in your widgetgroup.
 
 Put this part into your example file that should be called widget_&lt;widgetgroup&gt;.&lt;widget&gt;.html
 ```
