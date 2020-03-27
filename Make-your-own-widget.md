@@ -1,7 +1,7 @@
 Widgets provide access to the variable items using java script code. They consist of Twig/html macros which can be augmentented by java script. You should place your own widgets in the dropins/widgets or pages/(yourpages)/widgets folder. Don't use the dropins/widgets folder if you are using the auto page generation function in smarthomeNG (plugin visu_smartvisu) with enabled widget handling since this plugin empties the folder first before putting smarthomeNG plugins widgets there.
 
 ## Widget names
-Be aware that pages and widgets cannot have the same name! So if there is a widget called "multimedia.xxx", you have to avoid a multimedia.html in your pages folder!
+Be aware that pages and widgets cannot have the same name! So if there is a widget called "multimedia.xxx", you have to avoid a multimedia.html in your pages folder! Otherwise you will receive an "Error loading page"
 
 
 ## Simple Twig macros 
