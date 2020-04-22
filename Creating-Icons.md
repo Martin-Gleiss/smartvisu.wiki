@@ -18,3 +18,5 @@ All the other elements should NOT use classes but fill and stroke attributes lik
 <path fill="none" stroke="#000000" stroke-width="10" d="M321.6,235.3c0,5.6-4.5,10.1-10.1,10.1H29.6c-5.6,0-10.1-4.5-10.1-10.1
 	V54.1C19.5,48.5,24,44,29.6,44h281.9c5.6,0,10.1,4.5,10.1,10.1V235.3L321.6,235.3z"/>
 ```
+
+To colorize icons easily (black to white or vice versa) you can use [SVG Splash](https://apps.apple.com/de/app/svg-splash/id1507649807?mt=12) on Mac OS X.
