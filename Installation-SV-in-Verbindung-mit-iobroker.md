@@ -13,5 +13,3 @@ Am Schluss die Konfiguration speichern und los gehts.
 Viel Spaß
 
 P.S.: Bei den Plots ist zu beachten, dass SV nicht alle Modi beherrscht, die iobroker anbietet - und umgekehrt. Aktuell verfügbare Modi sind "min", "max", "avg" (iobroker: "average") und "on" (iobroker: "total").
-
-P.S.: 
