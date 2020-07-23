@@ -11,4 +11,5 @@
 
 # Erläuterungen (DE)
 [Ablauf Seitenaufbau / Datenfluss]( https://github.com/Martin-Gleiss/smartvisu/wiki/Ablauf-des-Seitenaufbaus-und-Datenflusses)
+
 [Infos zu Kalender / Waste Kalender](https://github.com/Martin-Gleiss/smartvisu/wiki/Kalender-und-Waste-Kalender)
