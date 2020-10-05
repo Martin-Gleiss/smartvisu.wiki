@@ -75,7 +75,7 @@ Bei einem hellen Design-Hintergrund bleibt das smartVISU-Logo und die Mini-Anzei
     <div class="mini">
     {{ clock.miniclock('', lang('format','time') ~ ', ' ~ lang('format','day') ) }} v{{ config_version_full }}</div>
     </a>
-    </div>[Anleitung](https://knx-user-forum.de/forum/supportforen/smartvisu/1544231-neues-smartvisu-design-mit-theme-roller-unter-version-2-9-2)
+    </div>
 
 # 4. Neues Theme auswählen
 Zum Abschluss in die smartVISU Konfiguration gehen, Visu-Cache leeren, ggf. auch Browser-Cache leeren und das neue Design auswählen.
