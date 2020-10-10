@@ -46,7 +46,7 @@ Zusätzlich sollte noch folgendes eingefügt werden, damit das smartVISU Logo se
 
 
 # 3. Hardcoded Design-Vorgaben anpassen (bis einschl. Version v2.9.2)
-Bis zur Version v2.9.2 gab es noch ein paar hart-codierte Design-Vorgaben in smartVISU, die sich nicht konfigurieren oder per CSS anpassen ließen. Das ist in den nachfolgenden Versionen geändert, so dass keine Anpassungen mehr erforderlich sind. 
+Bis zur Version v2.9.2 gibt es noch ein paar hart-codierte Design-Vorgaben in smartVISU, die sich nicht konfigurieren oder per CSS anpassen ließen. Das ist in den nachfolgenden Versionen geändert, so dass keine Anpassungen mehr erforderlich sind. 
 
 ## 3.a smartvisu/index.php
 Die Abfrage nach dem holo-inspired Design muss in die index.php eingebaut werden. Wenn euer Design anders heißt bzw. andersfarbige Icons besser zu eurem Design passen, bitte natürlich auf eure Bedürfnisse entsprechend anpassen.
