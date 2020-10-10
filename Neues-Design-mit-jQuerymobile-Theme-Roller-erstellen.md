@@ -67,7 +67,7 @@ Die markierte Abfrage muss in die index.php eingebaut werden. Wenn euer Design a
 
 
 ## 3.b smartvisu/pages/base/base.html
-Bei einem hellen Design-Hintergrund bleibt das smartVISU-Logo und die Mini-Anzeige von Uhrzeit und Visu-Version in weißer Schrift. Abhilfe schafft, die Textfarbe von weiß (#fff) auf schwarz (#000) zu ändern:
+Bis zur SV-Version v2.9.2 bleibt bei einem hellen Design-Hintergrund das smartVISU-Logo und die Mini-Anzeige von Uhrzeit und Visu-Version in weißer Schrift. Abhilfe schafft, die Textfarbe von weiß (#fff) auf schwarz (#000) zu ändern:
 
     <div class="ui-right">
     <a href="javascript:window.location.href=window.location.href" style="text-decoration:none;color:#000;">
@@ -76,6 +76,8 @@ Bei einem hellen Design-Hintergrund bleibt das smartVISU-Logo und die Mini-Anzei
     {{ clock.miniclock('', lang('format','time') ~ ', ' ~ lang('format','day') ) }} v{{ config_version_full }}</div>
     </a>
     </div>
+
+Alternativ können die beiden Zeilen &lt;a href ...&gt; und &lt;/a&gt; entfernt werden. Diese Lösung ist in nachfolgenden Versionen standardmäßig umgesetzt.
 
 # 4. Neues Theme auswählen
 Zum Abschluss in die smartVISU Konfiguration gehen, Visu-Cache leeren, ggf. auch Browser-Cache leeren und das neue Design auswählen.
