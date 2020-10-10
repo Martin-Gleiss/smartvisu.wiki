@@ -10,8 +10,8 @@ Es müssen noch ein paar smartVISU-spezifische Anpassungen ergänzt werden.
 
 Für smartVISU Versionen nach v2.9.2 müssen die Vereinbarungen zur Farbgebung als Metadaten in den Kopfzeilen der CSS-Datei angegeben werden (jeweils mit einem * in der 1. Spalte):
     
-    @default	design_icon0	icons/ws/
-    @default	design_icon1	icons/gn/
+    @default	design_icon0	icons/sw/
+    @default	design_icon1	icons/bl/
     
 Zudem müssen unabhängig von der SV Version am Ende der Datei noch Formate ergänzt werden. Am Besten klaut man von einem ähnlichen Design und passt bei Bedarf die Formatierung an. Zum holo-inspired Theme kann man ohne Änderungen aus dem ice.css den letzten Part in die holo-inspired.css hineinkopieren:
 
