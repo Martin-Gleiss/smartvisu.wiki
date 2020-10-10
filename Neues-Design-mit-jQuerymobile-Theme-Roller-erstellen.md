@@ -6,7 +6,15 @@ Die Designs von smartVISU entstammen alle dem sog. ThemeRoller von jQuerymobile 
 Das heutige Standard-Theme bei ThemeRoller entspricht recht genau dem früher als "holo-inspired" bekannten Design Theme. Dessen CSS-Dateien kann man im [ThemeRoller](http://themeroller.jquerymobile.com) herunterladen. Natürlich kann das Design dort vorher noch verändert werden. Das Ergebnis wird dann z.B. als "holo-inspiered" exportiert und die holo-inspired.css aus der Zip-Datei im Verzeichnis smartvisu/designs abgelegt. Da smartVISU CSS-Dateien "on the fly" minimiert, muss die holo-inspired.min.css nicht kopiert werden.
 
 # 2. CSS-Datei anpassen
-Es müssen noch ein paar smartVISU-spezifische Anpassungen ergänzt werden. Am Besten klaut man von einem ähnlichen Design und passt bei Bedarf die Formatierung an. Zum holo-inspired Theme kann man ohne Änderungen aus dem ice.css den letzten Part in die holo-inspired.css hineinkopieren:
+Es müssen noch ein paar smartVISU-spezifische Anpassungen ergänzt werden. 
+
+Für smartVISU Versionen nach v2.9.2 müssen die Vereinbarungen zur Farbgebung als Metadaten in den Kopfzeilen der CSS-Datei angegeben werden:
+    *
+    * @default	design_icon0	icons/ws/
+    * @default	design_icon1	icons/gn/
+    *
+
+Zudem müssen unabhängig von der SV Version am Ende der Datei noch Formate ergänzt werden. Am Besten klaut man von einem ähnlichen Design und passt bei Bedarf die Formatierung an. Zum holo-inspired Theme kann man ohne Änderungen aus dem ice.css den letzten Part in die holo-inspired.css hineinkopieren:
 
     /* smartVISU
     -----------------------------------------------------------------------------------------------------------*/
@@ -38,11 +46,11 @@ Zusätzlich sollte noch folgendes eingefügt werden, damit das smartVISU Logo se
     }
 
 
-# 3. Hardcoded Design-Vorgaben anpassen
-Es gibt noch ein paar hart-codierte Design-Vorgaben in smartVISU, die sich nicht konfigurieren oder per CSS anpassen lassen. 
+# 3. Hardcoded Design-Vorgaben anpassen (bis einschl. Version v2.9.2)
+Bis zur Version v2.9.2 gab es noch ein paar hart-codierte Design-Vorgaben in smartVISU, die sich nicht konfigurieren oder per CSS anpassen ließen. Das ist in den nachfolgenden Versionen geändert, so dass keine Anpassungen mehr erforderlich sind. 
 
 ## 3.a smartvisu/index.php
-Die markierte Abfrage muss in die index.php eingebaut werden. Wenn euer Design anders heißt bzw. andersfarbige Icons besser zu eurem Design passen, bitte natürlich auf eure Bedürfnisse entsprechend anpassen.
+Die Abfrage nach dem holo-inspired Design muss in die index.php eingebaut werden. Wenn euer Design anders heißt bzw. andersfarbige Icons besser zu eurem Design passen, bitte natürlich auf eure Bedürfnisse entsprechend anpassen.
 
     if (config_design == 'ice')
     {
