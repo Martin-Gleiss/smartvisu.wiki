@@ -26,4 +26,4 @@ Dateien, die für extends, include oder import gesucht werden, sucht Twig automa
        {% import 'mywidget.html' as mywidget %}
     {% endif %}`
 
-Die Funktion sucht in ./widgets, ./dropins, ./dropins/widgets und ./pages/<konfigurierte Seiten>/widgets. Sinnvoll ist dies, wenn man Widgets verwendet, die auch ohne die importierten Widgets auskommen (Beispiel: quad.html kann stateengine.html optional importieren).
+   Die Funktion sucht in ./widgets, ./dropins, ./dropins/widgets und ./pages/<konfigurierte Seiten>/widgets. Sinnvoll ist dies, wenn man Widgets   verwendet, die auch ohne die importierten Widgets auskommen (Beispiel: quad.html kann stateengine.html optional importieren).
