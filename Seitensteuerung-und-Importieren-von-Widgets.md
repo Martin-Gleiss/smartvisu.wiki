@@ -1,4 +1,4 @@
-Die Twig Template Engine unterstützt in v1.x noch das Importieren von Templates in den "Elternseiten", so dass dies auch auf den "Kinerseiten" verwendet werden können. Da Twig v1.x aktuell (Stand Januar 2021) weiter gepflegt wird, besteht keine Notwendigkeit, auf höhere Versionen umzusteigen, bei denen das nicht mehr möglich ist.
+Die Twig Template Engine unterstützt in v1.x noch das Importieren von Templates in den "Elternseiten", so dass dies auch auf den "Kinderseiten" verwendet werden können. Da Twig v1.x aktuell (Stand Januar 2021) weiter gepflegt wird, besteht keine Notwendigkeit, auf höhere Versionen umzusteigen, bei denen das nicht mehr möglich ist.
 
 Der User braucht sich in der Regel nicht darum zu kümmern, wo Widgets gespeichert sind, weil smartVISU diese selbständig sucht:
 
@@ -21,7 +21,9 @@ Dateien, die für extends, include oder import gesucht werden, sucht Twig automa
    - danach werden Initialisierungen vorgenommen und der io-Treiber gestartet.
 
 3. Während für die regulären Visu-Seiten alle benötigten Module automatisch importiert werden, muss man in eigenen Widgets die verwendeten smartVISU-Widgets selbst importieren. Das geht i.d.R. ohne Pfadangaben (s. Punkt 1). Zudem kann man mit der Twig-Funktion asset_exists() prüfen, ob eine Datei vorhanden ist:
-    `{% if asset_exists('mywidget.html' %}
+    `
+    {% if asset_exists('mywidget.html' %}
        {% import 'mywidget.html' as mywidget %}
-    {% endif %}`
+    {% endif %}
+    `
 Die Funktion sucht in ./widgets, ./dropins, ./dropins/widgets und ./pages/<konfigurierte Seiten>/widgets. Sinnvoll ist dies, wenn man Widgets verwendet, die auch ohne die importierten Widgets auskommen (Beispiel: quad.html kann stateengine.html optional importieren).
