@@ -16,3 +16,5 @@
 [Infos zu Kalender / Waste Kalender](https://github.com/Martin-Gleiss/smartvisu/wiki/Kalender-und-Waste-Kalender)
 
 [Infos zur Config-Seite](https://github.com/Martin-Gleiss/smartvisu/wiki/Config-Seite)
+
+[Seitensteuerung und Importieren von Widgets](https://github.com/Martin-Gleiss/smartvisu/wiki/Seitensteuerung-und-Importieren-von-Widgets)
