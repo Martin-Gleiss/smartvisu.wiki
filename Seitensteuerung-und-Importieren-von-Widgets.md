@@ -13,7 +13,7 @@ Der User braucht sich in der Regel nicht darum zu kümmern, wo Widgets gespeiche
    - ./dropins/widgets
 Dateien, die für extends, include oder import gesucht werden, sucht Twig automatisch in diesen Verzeichnissen.
 
-2. In den regulären Visu-Seiten wird i.d.R. die base.html eingebunden, die die Seitenaufteilung für Seitenmenü und Visuseite macht (alternativ die full.html, die eine Visuseite ohne Seitenmenü aufbaut). Beide erweitern die root.html, in der die wesentlichen Vorbereitungen für den Seiten aubau vorgenommen werden:
+2. In den regulären Visu-Seiten wird i.d.R. die base.html eingebunden, die die Seitenaufteilung für Seitenmenü und Visuseite macht (alternativ die full.html, die eine Visuseite ohne Seitenmenü aufbaut). Beide erweitern die root.html, in der die wesentlichen Vorbereitungen für den Seitenaufbau vorgenommen werden:
    - es werden alle html-Dateien importiert, die in ./dropins/widgets und ./pages/<konfigurierte Seiten>/widgets gefunden werden.
    - es werden alle css.Dateien importiert, die in  ./dropins, ./dropins/widgets, ./pages/<konfigurierte Seiten>/widgets und ./pages/<konfigurierte Seiten>/css gefunden werden
    - es werden alle js-Dateien importiert, die in ./dropins, ./dropins/widgets, ./pages/<konfigurierte Seiten>/widgets und ./pages/<konfigurierte Seiten>/js gefunden werden
@@ -21,9 +21,9 @@ Dateien, die für extends, include oder import gesucht werden, sucht Twig automa
    - danach werden Initialisierungen vorgenommen und der io-Treiber gestartet.
 
 3. Während für die regulären Visu-Seiten alle benötigten Module automatisch importiert werden, muss man in eigenen Widgets die verwendeten smartVISU-Widgets selbst importieren. Das geht i.d.R. ohne Pfadangaben (s. Punkt 1). Zudem kann man mit der Twig-Funktion asset_exists() prüfen, ob eine Datei vorhanden ist:
-    `
-    {% if asset_exists('mywidget.html' %}
+
+    `{% if asset_exists('mywidget.html' %}
        {% import 'mywidget.html' as mywidget %}
-    {% endif %}
-    `
+    {% endif %}`
+
 Die Funktion sucht in ./widgets, ./dropins, ./dropins/widgets und ./pages/<konfigurierte Seiten>/widgets. Sinnvoll ist dies, wenn man Widgets verwendet, die auch ohne die importierten Widgets auskommen (Beispiel: quad.html kann stateengine.html optional importieren).
