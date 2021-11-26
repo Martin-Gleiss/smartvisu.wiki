@@ -102,7 +102,7 @@ Now instead of calling other widgets, the parameter handshake for the jQuery mob
 ```
 The HTML tag must have an attribute called "data-widget" which corresponds to the widget name and "initSelector" in the jQuery mobile (jQm) / JavaScript section in "foo.js". The attribute "data-item" carries the item names which appear as "response[0, 1, ...] in the update method on the jQm side. If more than one item are used, data-item should be filled via the Twig-function {{ implode(itemlist) }}. Further options may be defined which appear in the option method in jQm widget.
 
-Methods for item updates etc. are made available in prototype methods provided in "$.sv.widget".  A widget is initialized with a name and reference to the prototype widget. The initSelector links the widget to it's html part (data-widget=...). Next, the options are initialized and filled with default values. Option names correspond with the data-<option> names in the html part of the widget. 
+Methods for item updates etc. are made available in prototype methods provided in "$.sv.widget".  A widget is initialized with a name and reference to the prototype widget. The initSelector links the widget to it's html part (data-widget=...). Next, the options are initialized and filled with default values. Option names correspond with the data-&lt;option&gt; names in the html part of the widget. 
 ```
   $.widget("sv.foo_bar", $.sv.widget, {
     initSelector: 'div[data-widget="foo.bar"]',
@@ -122,7 +122,7 @@ Methods for item updates etc. are made available in prototype methods provided i
 The JavaScript code is used to dynamically change the page contents according to the item values. Most important is the _update method which is called every time an item is changed which the widget is listening to. The composition of the different methods can't be described here in detail. Just look into the existing widgets in order to learn mor about the different methods.
 
 ## Widget documentation
-Any widget in the dropins/widget folder should not only cointain the &lt;widgetgroupname&gt;.html and &lt;widgetgroupname&gt;.js, but also a small example html for every widget in your widgetgroup.
+Any widget in the dropins/widget folder should not only contain the &lt;widgetgroupname&gt;.html and &lt;widgetgroupname&gt;.js, but also a small example html for every widget in your widgetgroup.
 
 Put this part into your example file that should be called widget_&lt;widgetgroup&gt;.&lt;widget&gt;.html
 ```
