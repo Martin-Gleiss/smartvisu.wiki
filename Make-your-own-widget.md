@@ -90,17 +90,19 @@ Now the function of the macro is defined. css formats are adressed via the "clas
 {% endmacro %}
 ```
 
-## Widgets with java script 
+## Widgets with JavaScript / jQuery mobile
 
 Head section, macro definition and import of other widgets (if necessary) is made like above.
-Now instead of calling other widgets, the parameter handshake for the java script macro is set up:
+Now instead of calling other widgets, the parameter handshake for the jQuery mobile macro is set up:
 ```
   <div {% if not id is empty %} id="{{ uid(page, id) }}"{% endif %} 
   data-widget="foo.bar" data-item="{{ item1 }},{{ item2 }}"
   data-min="{{ value_top|default('0') }}" data-max="{{ value_bottom|default('255') }}" 
   data-step="{{ step|default(5) }}">
 ```
-The HTML tag must have an attribute called "data-widget" which corresponds to the widget name and "initSelector" in the java script section in "foo.js". The attribute "data-item" carries the item names which appear as "response[0, 1, ...] in the update method on the java side. If numerous items are used, data-item should be filled via the Twig-function {{ implode(itemlist) }}. Further options may be defined which appear in the option method in java widget.
+The HTML tag must have an attribute called "data-widget" which corresponds to the widget name and "initSelector" in the jQuery mobile (jQm) / JavaScript section in "foo.js". The attribute "data-item" carries the item names which appear as "response[0, 1, ...] in the update method on the jQm side. If more than one item are used, data-item should be filled via the Twig-function {{ implode(itemlist) }}. Further options may be defined which appear in the option method in jQm widget.
+
+Methods for item updates etc. are made available in prototype methods provided in "$.sv.widget".  A widget is initialized with a name and reference to the prototype widget. The initSelector links the widget to it's html part (data-widget=...). Next, the options are initialized and filled with default values. Option names correspond with the data-<option> names in the html part of the widget. 
 ```
   $.widget("sv.foo_bar", $.sv.widget, {
     initSelector: 'div[data-widget="foo.bar"]',
@@ -117,7 +119,7 @@ The HTML tag must have an attribute called "data-widget" which corresponds to th
 	var h = parseInt(Math.min(Math.max((response[0] - min) / (max - min), 0), 1) * 13 * 14);
         ...
 ```
-The java code is used to dynamically change the page contents according to the item values. The composition of the different methods can't be described here in detail. 
+The JavaScript code is used to dynamically change the page contents according to the item values. Most important is the _update method which is called every time an item is changed which the widget is listening to. The composition of the different methods can't be described here in detail. Just look into the existing widgets in order to learn mor about the different methods.
 
 ## Widget documentation
 Any widget in the dropins/widget folder should not only cointain the &lt;widgetgroupname&gt;.html and &lt;widgetgroupname&gt;.js, but also a small example html for every widget in your widgetgroup.
