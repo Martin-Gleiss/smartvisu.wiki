@@ -119,10 +119,10 @@ Methods for item updates etc. are made available in prototype methods provided i
 	var h = parseInt(Math.min(Math.max((response[0] - min) / (max - min), 0), 1) * 13 * 14);
         ...
 ```
-The JavaScript code is used to dynamically change the page contents according to the item values. Most important is the _update method which is called every time an item is changed which the widget is listening to. The composition of the different methods can't be described here in detail. Just look into the existing widgets in order to learn mor about the different methods.
+The JavaScript code is used to dynamically change the page contents according to the item values. Most important is the _update method which is called every time an item is changed which the widget is listening to. The composition of the different methods can't be described here in detail. Just view  the existing widgets in order to learn more about the different methods.
 
 ## Widget documentation
-Any widget in the dropins/widget folder should not only contain the &lt;widgetgroupname&gt;.html and &lt;widgetgroupname&gt;.js, but also a small example html for every widget in your widgetgroup.
+Any widget in the dropins/widget folder should not only contain the &lt;widgetgroupname&gt;.html and &lt;widgetgroupname&gt;.js, but also a small example html for every widget in your widget group.
 
 Put this part into your example file that should be called widget_&lt;widgetgroup&gt;.&lt;widget&gt;.html
 ```
