@@ -18,3 +18,5 @@
 [Infos zur Config-Seite](https://github.com/Martin-Gleiss/smartvisu/wiki/Config-Seite)
 
 [Seitensteuerung und Importieren von Widgets](https://github.com/Martin-Gleiss/smartvisu/wiki/Seitensteuerung-und-Importieren-von-Widgets)
+
+[Icons in smartVISU](https://github.com/Martin-Gleiss/smartvisu/wiki/Icons-in-smartVISU)
