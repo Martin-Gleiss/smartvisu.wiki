@@ -18,4 +18,4 @@ Nachteile:
 - da die Umwandlung dynamisch gemacht wird, kann der smartVISU-Cache dies nicht speichern 
 - SVGs sind nicht interaktiv, d.h. z.B. beim Anklicken wird kein Event generiert. Das muss über das übergeordnete Element gemacht werden.
 
-
+basic.stateswitch und basic.symbol legen für jeden Zustand aus der Werteliste ein eigenes Icon an. Deren Icons werden also nicht dynamisch eingefärbt, sondern dies geschieht statisch (deshalb nur für die Klasse "icon1") und es werden lediglich die nicht benötigten Icons / Buttons dynamisch ausgeblendet. Dies ist sinnvoll, da gleichzeitig für jeden Zustand auch ein individuelles Icon festgelegt werden kann und damit ein dynamisches Styling sowieso nicht möglich ist. Nur der Indikator (icon0, icon1 oder blink) wird bei basic.stateswitch dynamisch durch das Hinzufügen von Klassen realisiert. 
