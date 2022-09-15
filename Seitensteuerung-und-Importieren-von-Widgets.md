@@ -31,7 +31,7 @@ Der User braucht sich in der Regel nicht darum zu kümmern, wo Widgets gespeiche
    Bzw. ab v3.3:
 
     `{% if asset_exists('mywidget.html' %}
-       {% import 'mywidget.html' as mywidget %}
+       {% import '@widgets/mywidget.html' as mywidget %}
     {% endif %}` 
 
    Die Funktion sucht in ./widgets, ./dropins, ./dropins/widgets, ./dropins/shwidgets und ./pages/&lt;konfigurierte Seiten&gt;/widgets. Sinnvoll ist dies, wenn man Widgets   verwendet, die auch ohne die importierten Widgets auskommen (Beispiel: quad.html kann stateengine.html optional importieren).
