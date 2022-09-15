@@ -2,21 +2,23 @@ Die Twig Template Engine unterstützt in v1.x noch das Importieren von Templates
 
 Der User braucht sich in der Regel nicht darum zu kümmern, wo Widgets gespeichert sind, weil smartVISU diese selbständig sucht:
 
-1. in der index.php wird der Twig-FileSystemLoader definiert, in dem die üblichen Pfade angelelegt werden, in denen die Template Engine Dateien sucht. Aktuell sind das die Verzeichnisse
-   - ./pages/<konigurierte Seiten>
-   - ./pages/<konigurierte Seiten>/widgets
+1. in der index.php wird der Twig-FileSystemLoader definiert, in dem die üblichen Pfade angelelegt werden, in denen die Template Engine Dateien für extends, include oder import sucht. Aktuell sind das die Verzeichnisse
+   - ./pages/&lt;konigurierte Seiten&gt;
+   - ./pages/&lt;konigurierte Seiten&gt;/widgets
    - ./pages/smarthome (sofern dieses existiert)
    - ./pages/base
    - ./widgets
    - ./apps
    - ./dropins
    - ./dropins/widgets
-Dateien, die für extends, include oder import gesucht werden, sucht Twig automatisch in diesen Verzeichnissen.
+   - ./dropins/shwidgets (für Plugin-spezifische Widgets von smarthomeNG)
+
+> Ab smartVISU v3.3 wird dies auf namespaces umgestellt. Dazu werden alle Widget-Ordner zusätzlich über einen namespace "@widgets" adressiert. In einer späteren Version werden die Widget-Ordner dann vom bisherigen Pfad getrennt, so dass sie ausschließlich über den namespace adressiert werden können.
 
 2. In den regulären Visu-Seiten wird i.d.R. die base.html eingebunden, die die Seitenaufteilung für Seitenmenü und Visuseite macht (alternativ die full.html, die eine Visuseite ohne Seitenmenü aufbaut). Beide erweitern die root.html, in der die wesentlichen Vorbereitungen für den Seitenaufbau vorgenommen werden:
-   - es werden alle html-Dateien importiert, die in ./dropins/widgets und ./pages/<konfigurierte Seiten>/widgets gefunden werden.
-   - es werden alle css.Dateien importiert, die in  ./dropins, ./dropins/widgets, ./pages/<konfigurierte Seiten>/widgets und ./pages/<konfigurierte Seiten>/css gefunden werden
-   - es werden alle js-Dateien importiert, die in ./dropins, ./dropins/widgets, ./pages/<konfigurierte Seiten>/widgets und ./pages/<konfigurierte Seiten>/js gefunden werden
+   - es werden alle html-Dateien importiert, die in ./dropins/widgets, ./dropins/shwidgets und ./pages/&lt;konfigurierte Seiten&gt;/widgets gefunden werden.
+   - es werden alle css.Dateien importiert, die in  ./dropins, ./dropins/widgets, ./dropins/shwidgets, ./pages/&lt;konfigurierte Seiten&gt;/widgets, ./pages/&lt; konfigurierte Seiten&gt;/widgets und ./pages/&lt;konfigurierte Seiten&gt;/css gefunden werden
+   - es werden alle js-Dateien importiert, die in ./dropins, ./dropins/widgets, ./dropins/shwidgets, ./pages/&lt;konfigurierte Seiten&gt;/widgets und ./pages/&lt;konfigurierte Seiten&gt;/js gefunden werden
    - zusätzlich werden alle fest zu smartVISU gehörenden Bibliotheken und Widgets (html, css und js) importiert
    - danach werden Initialisierungen vorgenommen und der io-Treiber gestartet.
 
@@ -26,4 +28,10 @@ Dateien, die für extends, include oder import gesucht werden, sucht Twig automa
        {% import 'mywidget.html' as mywidget %}
     {% endif %}`
 
-   Die Funktion sucht in ./widgets, ./dropins, ./dropins/widgets und ./pages/<konfigurierte Seiten>/widgets. Sinnvoll ist dies, wenn man Widgets   verwendet, die auch ohne die importierten Widgets auskommen (Beispiel: quad.html kann stateengine.html optional importieren).
+   Bzw. ab v3.3:
+
+    `{% if asset_exists('mywidget.html' %}
+       {% import 'mywidget.html' as mywidget %}
+    {% endif %}` 
+
+   Die Funktion sucht in ./widgets, ./dropins, ./dropins/widgets, ./dropins/shwidgets und ./pages/&lt;konfigurierte Seiten&gt;/widgets. Sinnvoll ist dies, wenn man Widgets   verwendet, die auch ohne die importierten Widgets auskommen (Beispiel: quad.html kann stateengine.html optional importieren).
