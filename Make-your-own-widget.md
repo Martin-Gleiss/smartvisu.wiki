@@ -1,4 +1,4 @@
-Widgets provide access to the variable items using java script code. They consist of Twig/html macros which can be augmentented by java script. You should place your own widgets in the dropins/widgets or pages/(yourpages)/widgets folder. Don't use the dropins/widgets folder if you are using the auto page generation function in smarthomeNG (plugin visu_smartvisu) with enabled widget handling since this plugin empties the folder first before putting smarthomeNG plugins widgets there.
+Widgets provide access to the variable items using javascript code. They consist of Twig/html macros for static display elements or for integration of existing widgets. Dynamic functions can be added using javascript or jQuery mobile code. You should place your own widgets in the dropins/widgets or pages/(yourpages)/widgets folder. Don't use the dropins/widgets folder if you are using the auto page generation function in smarthomeNG plugin "visu_smartvisu" with enabled widget handling since this plugin empties the folder first before putting smarthomeNG plugins widgets there. In smarthomeNG v1.9 this is solved with the new "smartvisu" plugin putting the widgets into dropins/shwidgets.
 
 You can use
 ```
@@ -9,13 +9,13 @@ You can use
 for comments in your code.
 
 ## Widget names
-Be aware that pages and widgets cannot have the same name! So if there is a widget called "multimedia.xxx", you have to avoid a multimedia.html in your pages folder! Otherwise you will receive an "Error loading page"
+Be aware that pages and widgets cannot have the same name! So if there is a widget called "multimedia.xxx", you have to avoid a multimedia.html in your pages folder! Otherwise you will receive an "Error loading page". As of smartVISU v3.3 this is solved by implementation of a namespace "@widgets" combining the search paths for the widgets. Widgets should then be imported using the namespace since the old importing method is deprecated and will be removed in a later version.
 
 
 ## Simple Twig macros 
 These widgets assemble standard widgets into combined visualisation elements. Here is a simple dimmer widget as example:
 
-**The head ("docstring") describes the macro parameters for documentation purposes** 
+**The head ("docstring") describes the macro parameters for documentation purposes.** 
 ```
 /**  
 * Standard dimmer with switching and dimming function  
@@ -37,7 +37,7 @@ These widgets assemble standard widgets into combined visualisation elements. He
 */
 ```
 #### Docstring ####
-Every widget macro must be documented by a preceding docstring comment which is used to generate documentation and contains information for Template Checker.
+Every widget macro must be documented by a preceding docstring comment which is used to generate documentation and contains information for Template Checker and the Widget Assistant.
 This has to be right above the macro defintion and starts by `/**` and end with `*/`. Every line has to begin with a `*`.
 
 The first line has to contain a short description of the widget.
@@ -50,9 +50,9 @@ The type may be one of the following:
 - image: An icon of the icons folder
 - text: A string
 - value: A number
-- color: Any css color like #FF0000, rgb(255,0,0), hsl(0, 100%, 50%), red or icon1
+- color: Any css color like #FF0000, rgb(255,0,0), hsl(0, 100%, 50%), red or icon1 (icon0 through icon5 as of v3.3)
 - item: A backend item
-- iconseries: A dynamic icon or a series icon (i.e. one with multiple states ending on _00, _10 etc.)
+- image: An icon or a dynamic icon
 - type: A type of a button, one of 'micro', 'mini', 'midi', 'icon' or 'text'
 - duration: A duration like 1h or 30s
 - format: PHP sprint like expression
@@ -67,20 +67,21 @@ If the parameter has a default value, add it after the equal sign: `@param {text
 Use the array form to set a list as default value: `@param {value[]=[0,1]}`
 
 Some types can be limited to discrete values by adding a list of allowed values in parentheses: `@param {text(left,right)}`
-If this is used for *formula* or *type* the values are allowed in addition to the predefined ones; i.e. `@param {type(foo)}` allows 'micro', 'mini', 'midi', 'icon', 'text' or 'foo'
+If this is used for *formula*, *color* or *type* the values are allowed in addition to the predefined ones; i.e. `@param {type(foo)}` allows 'micro', 'mini', 'midi', 'icon', 'text' or 'foo'
 
-It is now possible to include inline documentation plus examples for widgets put into dropins/widgets. Name the widget files which must include the head shown above `<widgetgroup>.html` and `<widgetgroup>.js`
+The inline documentation loads docu / example files for custom widgets if they are stored in the same directory as the widgets themselves, i.e. dropins/widgets or dropins/shwidgets. Name the widget files which must include the head shown above `<widgetgroup>.html` and `<widgetgroup>.js`
 
 Then, the widget docu page with examples needs to be called `widget_<widgetgroup>.<macroname>.html`
 
 **Macro definition with parameters**  
 The macro name and parameter field is being defined here. Later, the widget will be called with filename.macro if filename.html is imported as "filename" in your html page. E.g. if the macro is stored in "device.html" the call is "{{ device.dimmer (..<params>..) }} "  
-Other widgets used in the macro must be imported explicitely.
+Other widgets used in the macro must be imported explicitely. 
 ```
 {% macro dimmer(id, txt, item_switch, item_value, min, max, step, pic_on, pic_off, color_on, color_off, value_display, min_display, max_display) %}
 {% import "basic.html" as basic %}
+/** use {% import "@widgets/basic.html" as basic %} as from v3.3 */
 ```
-Now the function of the macro is defined. css formats are adressed via the "class" statement and a unique id must be defined. See the inline documentation for standard widget functions and parameters
+Now the function of the macro is defined. css formats are adressed via the "class" statement and a unique id can be defined. See the inline documentation for standard widget functions and parameters
 ```
   <div class="dimmer" data-widget="device.dimmer"{% if not id is empty %} id="{{ uid(page, id) }}"{% endif %}>
     {{ basic.stateswitch('', item_switch, 'icon', '', [ pic_off|default('light_light.svg'), pic_on|default('light_light.svg') ], '', [ color_off , color_on|default('icon1') ]) }}
