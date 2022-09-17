@@ -1,4 +1,4 @@
-Die Twig Template Engine unterstützt in v1.x noch das Importieren von Templates in den "Elternseiten", so dass dies auch auf den "Kinderseiten" verwendet werden können. Da Twig v1.x aktuell (Stand Januar 2021) weiter gepflegt wird, besteht keine Notwendigkeit, auf höhere Versionen umzusteigen, bei denen das nicht mehr möglich ist.
+Die Twig Template Engine unterstützt in v1.x noch das Importieren von Templates in den "Elternseiten", so dass dies auch auf den "Kinderseiten" verwendet werden können. Twig v1.x wird allerdings seit November 2021 nicht mehr weiter gepflegt. Aktuell (September 2022) besteht noch keine Notwendigkeit eines Wechsels. 
 
 Der User braucht sich in der Regel nicht darum zu kümmern, wo Widgets gespeichert sind, weil smartVISU diese selbständig sucht:
 
