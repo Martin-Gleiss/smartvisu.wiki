@@ -23,7 +23,7 @@ Dies war in v3.3 noch zusätzlich zum bisherigen Pfad implementiert. Ab v3.5 wur
    - es werden alle html-Dateien importiert, die in ./dropins/widgets, ./dropins/shwidgets und ./pages/&lt;konfigurierte Seiten&gt;/widgets gefunden werden.
    - es werden alle css.Dateien importiert, die in  ./dropins, ./dropins/widgets, ./dropins/shwidgets, ./pages/&lt;konfigurierte Seiten&gt;/widgets, ./pages/&lt; konfigurierte Seiten&gt;/widgets und ./pages/&lt;konfigurierte Seiten&gt;/css gefunden werden
    - es werden alle js-Dateien importiert, die in ./dropins, ./dropins/widgets, ./dropins/shwidgets, ./pages/&lt;konfigurierte Seiten&gt;/widgets und ./pages/&lt;konfigurierte Seiten&gt;/js gefunden werden
-   - zusätzlich werden alle fest zu smartVISU gehörenden Bibliotheken und Widgets (html, css und js) importiert
+   - zusätzlich werden alle fest zu smartVISU gehörenden Bibliotheken und Widgets (html, css und js) importiert (Ausnahme: appliance.html)
    - danach werden Initialisierungen vorgenommen und der io-Treiber gestartet.
 
 3. Während für die regulären Visu-Seiten alle benötigten Module automatisch importiert werden, muss man in eigenen Widgets die verwendeten smartVISU-Widgets selbst importieren. Das geht i.d.R. ohne Pfadangaben (s. Punkt 1). Zudem kann man mit der Twig-Funktion asset_exists() prüfen, ob eine Datei vorhanden ist:
