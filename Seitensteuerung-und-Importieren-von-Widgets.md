@@ -11,7 +11,7 @@ Der User braucht sich in der Regel nicht darum zu kümmern, wo Widgets gespeiche
    - ./apps
    - ./dropins
 
-> Ab smartVISU v3.3 wurde dies auf namespaces umgestellt. Alle Widget-Ordner werden nun  über einen namespace "@widgets" adressiert:
+Ab smartVISU v3.3 wurden alle Widget-Ordner im namespace "@widgets" zusammengefasst:
    - ./pages/&lt;konigurierte Seiten&gt;/widgets
    - ./widgets
    - ./dropins/widgets
