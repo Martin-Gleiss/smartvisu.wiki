@@ -1,4 +1,4 @@
-Widgets provide access to the variable items using javascript code. They consist of Twig/html macros for static display elements or for integration of existing widgets. Dynamic functions can be added using javascript or jQuery mobile code. You should place your own widgets in the dropins/widgets or pages/(yourpages)/widgets folder. Don't use the dropins/widgets folder if you are using the auto page generation function in smarthomeNG plugin "visu_smartvisu" with enabled widget handling since this plugin empties the folder first before putting smarthomeNG plugins widgets there. In smarthomeNG v1.9 this is solved with the new "smartvisu" plugin putting the widgets into dropins/shwidgets.
+Widgets provide access to the variable items using javascript code. They consist of Twig/html macros for static display elements or for integration of existing widgets. Dynamic functions can be added using javascript or jQuery mobile code. You should place your own widgets in the dropins/widgets or pages/(yourpages)/widgets folder. Don't use the dropins/shwidgets folder if you are using the auto page generation function of smarthomeNG's smartvisu plugin  with enabled widget handling since this plugin empties the folder first before putting plugin widgets there.
 
 You can use
 ```
@@ -9,7 +9,7 @@ You can use
 for comments in your code.
 
 ## Widget names
-Be aware that pages and widgets cannot have the same name! So if there is a widget called "multimedia.xxx", you have to avoid a multimedia.html in your pages folder! Otherwise you will receive an "Error loading page". As of smartVISU v3.3 this is solved by implementation of a namespace "@widgets" combining the search paths for the widgets. Widgets should then be imported using the namespace since the old importing method is deprecated and will be removed in a later version.
+Be aware that pages and widgets cannot have the same name before smartVISU v3.3! So if there is a widget called "multimedia.xxx", you have to avoid a multimedia.html in your pages folder! Otherwise you will receive an "Error loading page". As of smartVISU v3.3 this is solved by implementation of a namespace "@widgets" combining the search paths for the widgets. Widgets should then be imported using the namespace since the old importing method is deprecated and has been removed in v3.5.
 
 
 ## Simple Twig macros 
@@ -37,7 +37,7 @@ These widgets assemble standard widgets into combined visualisation elements. He
 */
 ```
 #### Docstring ####
-Every widget macro must be documented by a preceding docstring comment which is used to generate documentation and contains information for Template Checker and the Widget Assistant.
+Every widget macro must be documented by a preceding docstring comment which is used to generate documentation and contains information for the Template Checker and the Widget Assistant.
 This has to be right above the macro defintion and starts by `/**` and end with `*/`. Every line has to begin with a `*`.
 
 The first line has to contain a short description of the widget.
@@ -78,8 +78,8 @@ The macro name and parameter field is being defined here. Later, the widget will
 Other widgets used in the macro must be imported explicitely. 
 ```
 {% macro dimmer(id, txt, item_switch, item_value, min, max, step, pic_on, pic_off, color_on, color_off, value_display, min_display, max_display) %}
-{% import "basic.html" as basic %}
-/** use {% import "@widgets/basic.html" as basic %} as from v3.3 */
+{% import "@widgets/basic.html" as basic %}
+/** use {% import "basic.html" as basic %} if your smartVISU version is less than v3.3 */
 ```
 Now the function of the macro is defined. css formats are adressed via the "class" statement and a unique id can be defined. See the inline documentation for standard widget functions and parameters
 ```
@@ -103,7 +103,7 @@ Now instead of calling other widgets, the parameter handshake for the jQuery mob
 ```
 The HTML tag must have an attribute called "data-widget" which corresponds to the widget name and "initSelector" in the jQuery mobile (jQm) / JavaScript section in "foo.js". The attribute "data-item" carries the item names which appear as "response[0, 1, ...] in the update method on the jQm side. If more than one item are used, data-item should be filled via the Twig-function {{ implode(itemlist) }}. Further options may be defined which appear in the option method in jQm widget.
 
-Methods for item updates etc. are made available in prototype methods provided in "$.sv.widget".  A widget is initialized with a name and reference to the prototype widget. The initSelector links the widget to it's html part (data-widget=...). Next, the options are initialized and filled with default values. Option names correspond with the data-&lt;option&gt; names in the html part of the widget. 
+Some methods for widget creation etc. are made available in prototype methods provided in "$.sv.widget" (last section of ./lib/base/base.js). Be aware that a method you define from scratch will overwrite any existing prototype method for this widget. By calling `this._super()` first in the method you make sure the prototype code is executed before your own code. A widget is initialized with a name and reference to the prototype widget. The initSelector links the widget to it's html part (data-widget=...). Next, the options are initialized and filled with default values. Option names correspond with the data-&lt;option&gt; names in the html part of the widget. 
 ```
   $.widget("sv.foo_bar", $.sv.widget, {
     initSelector: 'div[data-widget="foo.bar"]',
