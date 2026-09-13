@@ -13,30 +13,7 @@ Für smartVISU Versionen nach v2.9.2 müssen die Vereinbarungen zur Farbgebung a
     @default	design_icon0	icons/sw/
     @default	design_icon1	icons/bl/
     
-Zudem müssen unabhängig von der SV Version am Ende der Datei noch Formate ergänzt werden. Am Besten klaut man von einem ähnlichen Design und passt bei Bedarf die Formatierung an. Zum holo-inspired Theme kann man ohne Änderungen aus dem ice.css den letzten Part in die holo-inspired.css hineinkopieren:
-
-    /* smartVISU
-    -----------------------------------------------------------------------------------------------------------*/
-    .icon0, a.ui-link {
-    stroke: #000;
-    fill: #000;
-    stop-color: #000;
-    }
-
-    .icon1, a.ui-link:hover, a.ui-link:active {
-    stroke: #5595c6;
-    fill: #5595c6;
-
-    stop-color: #5595c6;
-    }
-
-    .switch.icon1,
-    html .ui-btn.icon1,
-    [data-widget="basic.print"].icon1,
-    [data-widget="basic.symbol"] .icon1 {
-    color: #5595c6;
-    }
-
+Zudem müssen unabhängig von der SV Version am Ende der Datei noch Formate ergänzt werden. Am Besten klaut man von einem ähnlichen Design und passt bei Bedarf die Formatierung an. Zum holo-inspired Theme kann man ohne Änderungen aus dem ice.css den letzten Part in die holo-inspired.css hineinkopieren. Die Formate beginnen mit dem Abschnitt `/* Highcharts`, bzw. (ab v3.6) `/* Plots, e.g. Highcharts` und gehen bis zum Ende der Datei.
 
 Zusätzlich sollte noch folgendes eingefügt werden, damit das smartVISU Logo seine originale Schriftart "Dosis" behält. holo-inspired nutzt ansonsten "Sans-serif".
 
