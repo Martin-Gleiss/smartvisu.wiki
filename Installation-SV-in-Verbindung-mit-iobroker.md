@@ -13,3 +13,5 @@ Am Schluss die Konfiguration speichern und los gehts.
 Viel Spaß
 
 P.S.: Bei den Plots ist zu beachten, dass SV nicht alle Modi beherrscht, die iobroker anbietet - und umgekehrt. Aktuell verfügbare Modi sind "min", "max", "avg" (iobroker: "average") und "on" (iobroker: "total").
+
+P.P.S: um die universelle Zeitschaltuhr (UZSU) nutzen zu können, muss man in ioBroker ein spezielles JavaScript aktivieren. Das Skript und weitere Hinweise sind im Ordner ./driver/iobroker_uzsu zu finden. 
